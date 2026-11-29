@@ -319,7 +319,7 @@ const dias=[
 
 /* ==================== FASE 2 ====================
    Igual que la Fase 1: rellenar plan, tr, st y notas de cada día. */
-const fase2={nombre:'Fase 2 · Arequipa, Colca y Titicaca',fechas:'9–16 abril',ruta:'Arequipa, caminatas por el Cañón del Colca, Puno y el lago Titicaca'};
+const fase2={nombre:'Fase 2 · Arequipa, Colca y Titicaca',fechas:'9–15 abril',ruta:'Arequipa, caminatas por el Cañón del Colca, Puno y el lago Titicaca'};
 
 const dias2=[
  {t:'Arequipa',d:'Vie 9 abr',a:2335,
@@ -349,34 +349,27 @@ const dias2=[
         'Mirador de los Volcanes, el punto más alto del día',
         'Llegada a Chivay y tarde en las aguas termales'],
   tr:['Bus o transporte turístico Arequipa → Chivay'],
-  st:['Alojamiento en Chivay (3 noches: 11, 12 y 13, el mismo hotel)'],
+  st:['Alojamiento en Chivay (2 noches: 11 y 12, el mismo hotel)'],
   notas:['En el Mirador de los Volcanes se pasa de 4.800 m: ir despacio, mate de coca',
          'De noche hace mucho frío: forro polar y gorro']},
  {t:'🥾 Cóndores y borde del cañón',d:'Lun 12 abr',a:3635,
-  plan:['Amanecer en la Cruz del Cóndor: los cóndores vuelan a primera hora',
+  plan:['Salida de Chivay hacia las 7:00 (1 h en coche)',
+        'Cruz del Cóndor: los cóndores vuelan entre las 8:00 y las 10:00',
         '🥾 Caminata suave por el borde del cañón, de mirador en mirador (1–2 h, casi llano)',
         'Vuelta parando en los pueblos del valle: Maca y Yanque',
         'Tarde tranquila en Chivay'],
-  tr:['Tour o transporte local desde Chivay'],
+  tr:['Tour corto desde Chivay, bus local o taxi negociado (ida, espera y vuelta)'],
   st:['Mismo alojamiento de Chivay (2ª noche)'],
-  notas:['Llevar ropa de abrigo para el amanecer',
+  notas:['Llevar ropa de abrigo: a primera hora hace frío',
          'Agua, gorra y crema solar para la caminata']},
- {t:'🥾 Paseo por el valle del Colca',d:'Mar 13 abr',a:3635,
-  plan:['Desayuno sin prisa',
-        '🥾 Paseo por el valle entre pueblos, terrazas incas y ruinas (por ejemplo Yanque y Uyo Uyo, 2–3 h, tranquilo)',
-        'Tarde en las termas',
-        'Preparar las mochilas para mañana'],
-  tr:['A pie, o taxi corto desde Chivay hasta el inicio del paseo'],
-  st:['Mismo alojamiento de Chivay (3ª noche)'],
-  notas:['Ir a nuestro ritmo, con paradas y mucha agua']},
- {t:'Colca → Puno',d:'Mié 14 abr',a:3830,
+ {t:'Colca → Puno',d:'Mar 13 abr',a:3830,
   plan:['Mañana tranquila en Chivay',
         'Bus turístico a Puno con paradas en miradores',
         'Llegada a Puno, cena y descanso'],
   tr:['Bus turístico Chivay → Puno (sale a mediodía, unas 6 h 30 min)'],
-  st:['Alojamiento en Puno (2 noches: 14 y 15)'],
+  st:['Alojamiento en Puno (2 noches: 13 y 14)'],
   notas:['Puno está a 3.800 m: la noche más alta del viaje, ir con calma']},
- {t:'Lago Titicaca: Uros y Taquile',d:'Jue 15 abr',a:3830,
+ {t:'Lago Titicaca: Uros y Taquile',d:'Mié 14 abr',a:3830,
   plan:['Excursión de día por el lago Titicaca',
         'Islas flotantes de los Uros',
         'Isla de Taquile: tejidos y vistas del lago',
@@ -385,17 +378,18 @@ const dias2=[
   st:['Mismo alojamiento de Puno (2ª noche)'],
   notas:['Crema solar: en el lago el sol quema mucho',
          'Llevar chaqueta: en la barca hace viento']},
- {t:'Puno → Cusco',d:'Vie 16 abr',a:3400,
+ {t:'Puno → Cusco',d:'Jue 15 abr',a:3400,
   plan:['Bus turístico a Cusco con paradas: Pukará, Abra La Raya, Raqchi y Andahuaylillas',
         'Llegada a Cusco por la tarde, cena tranquila y a descansar'],
   tr:['Bus turístico Puno → Cusco (unas 10 h con paradas, almuerzo incluido)'],
-  st:['Alojamiento en Cusco (desde el 16)'],
+  st:['Alojamiento en Cusco (desde el 15)'],
   notas:['Notas']}
 ];
 /* ==================== FASE 3 ==================== */
-const fase3={nombre:'Fase 3 · Cusco y Machu Picchu',fechas:'17–25 abril',ruta:'Cusco, Valle Sagrado y Machu Picchu'};
+const fase3={nombre:'Fase 3 · Cusco y Machu Picchu',fechas:'16–25 abril',ruta:'Cusco, Valle Sagrado y Machu Picchu'};
 
 const dias3=[
+ {t:'Cusco a nuestro ritmo',d:'Vie 16 abr',a:3400,plan:[],tr:[],st:['Mismo alojamiento de Cusco'],notas:[]},
  {t:'Cusco a nuestro ritmo',d:'Sáb 17 abr',a:3400,
   plan:['Día tranquilo para aclimatarse a los 3.400 m',
         'Paseo sin prisa por el centro'],
@@ -442,7 +436,7 @@ const dias4=[
  {t:'Vuelta a casa',d:'Dom 2 may',a:150,plan:['Vuelo Lima → Barcelona a las 21:20 (llegada lun 3 a las 16:35)'],tr:[],st:[],notas:[]}
 ];
 
-/* QUÉ RESERVAR, por días: el número es el día del viaje (Fase 1 = días 1 a 7, Fase 2 = 8 a 15, Fase 3 = 16 a 24, Fase 4 = 25 a 31).
+/* QUÉ RESERVAR, por días: el número es el día del viaje (Fase 1 = días 1 a 7, Fase 2 = 8 a 14, Fase 3 = 15 a 24, Fase 4 = 25 a 31).
    Cada lista va entre [ ] con textos entre 'comillas' separados por comas. */
 const reservar={
  1:['Vuelo BCN → Lima',
@@ -462,13 +456,13 @@ const reservar={
     'Alojamiento en Arequipa (3 noches: 8, 9 y 10)'],
  9:['Confirmar el transporte turístico al Colca de mañana (día 10)'],
  10:['Transporte turístico Arequipa → Chivay',
-     'Alojamiento en Chivay (3 noches: 11, 12 y 13)'],
+     'Alojamiento en Chivay (2 noches: 11 y 12)'],
  11:['Tour o transporte a la Cruz del Cóndor'],
- 13:['Bus turístico Chivay → Puno',
-     'Alojamiento en Puno (2 noches: 14 y 15)'],
- 14:['Excursión Uros + Taquile'],
- 15:['Bus turístico Puno → Cusco (vie 16)',
-     'Alojamiento en Cusco (desde el 16)'],
+ 12:['Bus turístico Chivay → Puno',
+     'Alojamiento en Puno (2 noches: 13 y 14)'],
+ 13:['Excursión Uros + Taquile'],
+ 14:['Bus turístico Puno → Cusco (jue 15)',
+     'Alojamiento en Cusco (desde el 15)'],
  17:['Restaurante especial para la cena de cumpleaños 🎂']
 };
 

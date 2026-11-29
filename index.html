@@ -319,7 +319,7 @@ const dias=[
 
 /* ==================== FASE 2 ====================
    Igual que la Fase 1: rellenar plan, tr, st y notas de cada día. */
-const fase2={nombre:'Fase 2 · Arequipa, Colca y Titicaca',fechas:'9–14 abril',ruta:'Arequipa, tour por el Cañón del Colca, Puno y el lago Titicaca'};
+const fase2={nombre:'Fase 2 · Arequipa, Colca y Titicaca',fechas:'9–15 abril',ruta:'Arequipa, tour por el Cañón del Colca, Puno y el lago Titicaca'};
 
 const dias2=[
  {t:'Arequipa',d:'Vie 9 abr',a:2335,
@@ -358,7 +358,7 @@ const dias2=[
 'Una agencia de Arequipa lo indica así:',
 
 'S/ 70 por persona para extranjeros, es decir, para ti.',
-'S/ 40 por persona para latinoamericanos. ¿Quizas pagues tu solo 40? veremos jiji '
+'S/ 40 por persona para latinoamericanos. ¿Quizas pagues tu solo 40? veremos jiji ',
         'Hay que llevar suficiente dinero en efectivo' ]},
  {t:'🚐 Tour Colca, día 2: cóndores → Puno',d:'Lun 12 abr',a:3830,
   plan:['Salida hacia las 6:30 a la Cruz del Cóndor',
@@ -368,31 +368,38 @@ const dias2=[
         'Comida en Chivay hacia las 12:00 (se paga aparte)',
         'Furgoneta a Puno desde las 13:15, llegada hacia las 19:30'],
   tr:['Furgoneta del tour hasta Puno'],
-  st:['Alojamiento en Puno (2 noches: 12 y 13)'],
+  st:['Alojamiento en Puno (3 noches: 12, 13 y 14)'],
   notas:['Día largo: llevar agua, snacks y algo para el viaje',
          'Ropa de abrigo: a primera hora hace frío',
          'Puno está a 3.800 m: la noche más alta del viaje, ir con calma']},
- {t:'Lago Titicaca: Uros y Taquile',d:'Mar 13 abr',a:3830,
+ {t:'😴 Descanso en Puno',d:'Mar 13 abr',a:3830,
+  plan:['Día de descanso total, sin hacer nada',
+        'Dormir, desayuno largo y paseo sin prisa',
+        'Aclimatarse a los 3.800 m'],
+  tr:['A pie'],
+  st:['Mismo alojamiento de Puno (2ª noche)'],
+  notas:['Si no lo tenemos, mirar hoy la excursión de mañana a Uros + Taquile']},
+ {t:'Lago Titicaca: Uros y Taquile',d:'Mié 14 abr',a:3830,
   plan:['Excursión de día por el lago Titicaca',
         'Islas flotantes de los Uros',
         'Isla de Taquile: tejidos y vistas del lago',
         'Vuelta a Puno por la tarde'],
-  tr:['Barca desde el puerto de Puno (excursión organizada)'],
-  st:['Mismo alojamiento de Puno (2ª noche)'],
+  tr:['Tour de día completo con recogida en el hotel (mejor en lancha rápida)',
+      'PENDIENTE: reservarlo en Puno el día antes o por GetYourGuide'],
+  st:['Mismo alojamiento de Puno (3ª noche)'],
   notas:['Crema solar: en el lago el sol quema mucho',
          'Llevar chaqueta: en la barca hace viento']},
- {t:'Puno → Cusco',d:'Mié 14 abr',a:3400,
+ {t:'Puno → Cusco',d:'Jue 15 abr',a:3400,
   plan:['Bus turístico a Cusco con paradas: Pukará, Abra La Raya, Raqchi y Andahuaylillas',
         'Llegada a Cusco por la tarde, cena tranquila y a descansar'],
   tr:['Bus turístico Puno → Cusco (unas 10 h con paradas, almuerzo incluido)'],
-  st:['Alojamiento en Cusco (desde el 14)'],
+  st:['Alojamiento en Cusco (desde el 15)'],
   notas:['Notas']}
 ];
 /* ==================== FASE 3 ==================== */
-const fase3={nombre:'Fase 3 · Cusco y Machu Picchu',fechas:'15–25 abril',ruta:'Cusco, Valle Sagrado y Machu Picchu'};
+const fase3={nombre:'Fase 3 · Cusco y Machu Picchu',fechas:'16–25 abril',ruta:'Cusco, Valle Sagrado y Machu Picchu'};
 
 const dias3=[
- {t:'Cusco a nuestro ritmo',d:'Jue 15 abr',a:3400,plan:[],tr:[],st:['Mismo alojamiento de Cusco'],notas:[]},
  {t:'Cusco a nuestro ritmo',d:'Vie 16 abr',a:3400,plan:[],tr:[],st:['Mismo alojamiento de Cusco'],notas:[]},
  {t:'Cusco a nuestro ritmo',d:'Sáb 17 abr',a:3400,
   plan:['Día tranquilo para aclimatarse a los 3.400 m',
@@ -440,7 +447,7 @@ const dias4=[
  {t:'Vuelta a casa',d:'Dom 2 may',a:150,plan:['Vuelo Lima → Barcelona a las 21:20 (llegada lun 3 a las 16:35)'],tr:[],st:[],notas:[]}
 ];
 
-/* QUÉ RESERVAR, por días: el número es el día del viaje (Fase 1 = días 1 a 7, Fase 2 = 8 a 13, Fase 3 = 14 a 24, Fase 4 = 25 a 31).
+/* QUÉ RESERVAR, por días: el número es el día del viaje (Fase 1 = días 1 a 7, Fase 2 = 8 a 14, Fase 3 = 15 a 24, Fase 4 = 25 a 31).
    Cada lista va entre [ ] con textos entre 'comillas' separados por comas. */
 const reservar={
  1:['Vuelos comprados ✅ (BCN → Santiago, Santiago → Lima y Lima → BCN)',
@@ -458,12 +465,12 @@ const reservar={
  7:['Bus Chala → Arequipa (comprar en Chala el día 6)',
     'Alojamiento en Arequipa (3 noches: 8, 9 y 10)'],
  9:['Tour de 2 días al Colca con final en Puno (GetYourGuide), para el dom 11'],
- 10:['Hotel en Chivay (1 noche), si no va incluido en el tour',
-     'Llevar efectivo: Boleto Turístico del Colca (unos 70 soles por persona)'],
- 11:['Alojamiento en Puno (2 noches: 12 y 13)'],
- 12:['Excursión Uros + Taquile'],
- 13:['Bus turístico Puno → Cusco (mié 14)',
-     'Alojamiento en Cusco (desde el 14)'],
+ 10:['Hotel en Chivay (1 noche, NO va incluido en el tour): céntrico y con calefacción',
+     'Llevar efectivo: Boleto Turístico del Colca (70 soles extranjeros, 40 latinoamericanos)'],
+ 11:['Alojamiento en Puno (3 noches: 12, 13 y 14)'],
+ 12:['PENDIENTE: excursión Uros + Taquile para mañana (en Puno o por GetYourGuide)'],
+ 14:['Bus turístico Puno → Cusco (jue 15)',
+     'Alojamiento en Cusco (desde el 15)'],
  17:['Restaurante especial para la cena de cumpleaños 🎂']
 };
 
